@@ -1,0 +1,11 @@
+function startHack() {
+    let hackDiv = document.getElementById("hack");
+
+    setInterval(() => {
+        let text = "";
+        for (let i = 0; i < 60; i++) {
+            text += Math.floor(Math.random() * 10);
+        }
+        hackDiv.innerHTML = text;
+    }, 100);
+}
